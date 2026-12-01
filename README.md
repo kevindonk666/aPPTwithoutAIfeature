@@ -1,6 +1,6 @@
-# PPT 技能 / PPT skills
+# aPPTwithoutAIfeature
 
-## Norman Paper2PPT
+## 论文汇报技能
 
 将学术论文 PDF 转成中文科研汇报，保留论文原图，可选逐页讲稿和可编辑 PPTX。
 
