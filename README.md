@@ -4,9 +4,7 @@
 
 将学术论文 PDF 转成中文科研汇报，保留论文原图，可选逐页讲稿和可编辑 PPTX。
 
-在 [v1.1.0 下载页](https://github.com/kevindonk666/aPPTwithoutAIfeature/releases/tag/norman-paper2ppt-v1.1.0) 选择与你的系统和 CPU 对应的 ZIP。每个 ZIP 包含 `norman-paper2ppt/` 技能文件夹、对应平台的程序、使用说明和第三方许可说明。
-
-下载后解压，将 `norman-paper2ppt/` 放到支持 Agent Skills 的客户端的技能目录。Codex 中可输入「使用 `$norman-paper2ppt` 为这篇论文制作科研汇报 PPT」。平台依赖和可编辑输出的条件见[使用说明](norman-paper2ppt/README.md)及[技能入口](norman-paper2ppt/SKILL.md)。
+打开 [v1.1.0 下载页](https://github.com/kevindonk666/aPPTwithoutAIfeature/releases/tag/aPPTwithoutAIfeature-v1.1.0)，选择与你的系统和 CPU 对应的 ZIP。解压后，将 ZIP 内含有 `SKILL.md` 的整个文件夹放到支持 Agent Skills 的客户端的技能目录。安装步骤、调用方式和平台依赖见包内说明。
 
 ## PPT from reference
 
