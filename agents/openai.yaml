@@ -1,0 +1,4 @@
+interface:
+  display_name: "按自备 PPT 样板制作"
+  short_description: "按自备 PPT 和原文制作演示，变化章节构图，加入独立配图与逐层放映"
+  default_prompt: "用 $ppt-from-reference，根据我上传的样板和文献制作可编辑演示文稿，先让我选择复述详细程度（精简／中档／详细）和配图（少／中档／氛围）。"
